@@ -164,7 +164,7 @@ streamlit run app.py
 
 ---
 
-## 🚀 What I'd Do With Another Week
+## 🚀 Some improvements to make it Smart
 
 1. **Persistent SQL Database:** Replace the in-memory `ClinicStore` dictionary with SQLite or PostgreSQL + Prisma for robust multi-session durability.
 2. **Async Batch Processing:** Implement asynchronous concurrent workers (`asyncio`) to process 1,000+ inbox messages simultaneously.
